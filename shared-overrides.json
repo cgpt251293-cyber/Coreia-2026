@@ -1,5 +1,22 @@
 {
   "version": 1,
-  "updatedAt": null,
-  "overrides": {}
+  "updatedAt": "2026-12-06T08:13:19.510Z",
+  "overrides": {
+    "2026-12-12::BLOCO DE RECUPERAÇÃO": {
+      "summary": "Primeiro usar este tempo para alguma coisa importante que tenha falhado durante a viagem.",
+      "details": "Primeiro usar este tempo para alguma coisa importante que tenha falhado durante a viagem.\nPrioridade\nalguma atração obrigatória perdida por meteorologia;\nGyeongbokgung, se a cerimónia tiver sido cancelada;\ncompras importantes que tenham ficado por fazer.\nSE TUDO CORREU COMO PREVISTO\nFazer:\nNAMDAEMUN → MYEONGDONG\nSem pressa e sem nova checklist turística.",
+      "editedAt": "2026-11-16T23:45:27.990Z",
+      "deleted": false
+    },
+    "2026-11-27::Aterragem em Incheon (ICN)": {
+      "deleted": true,
+      "editedAt": "2026-11-23T16:45:32.646Z"
+    },
+    "2026-12-10::THE HYUNDAI SEOUL CHRISTMAS VILLAGE": {
+      "summary": "📅 10 dezembro 🕞 15:30 👥 4 pessoas \nNAO HA BILHETES ->IFC MALL?",
+      "details": "📅 10 dezembro\n🕞 15:30\n👥 4 pessoas\nA edição 2026 decorre no Sounds Forest, 5.º piso, com tema de Natal inspirado em Nova Iorque.\nContar com ~1 hora para:\ncenários;\ndecoração;\ninstalações;\nfotografias.",
+      "editedAt": "2026-12-04T00:11:36.628Z",
+      "deleted": false
+    }
+  }
 }
